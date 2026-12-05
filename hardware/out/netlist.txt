@@ -1,0 +1,110 @@
+3V3            U3.3V3  J3.VDD  R45.2  R46.2  R47.2  R48.2  C75.1  C76.1
+ADS_CS         U1.39  U2.39  U3.D3  R42.1
+ADS_DRDY       U1.47  U3.D1
+ADS_MISO       U1.43  U3.D9
+ADS_MOSI       U1.34  U2.34  U3.D10
+ADS_NRST       U1.35  U1.36  U2.35  U2.36  U3.D2  R41.1
+ADS_SCLK       U1.40  U2.40  U3.D8
+AVDD           U5.OUT  C71.1  FB2.1  FB3.1
+AVDD_U1        U1.19  U1.21  U1.22  U1.56  U1.59  U1.54  C8.1  C9.1  C10.1  C11.1  C12.1  C13.1  FB2.2
+AVDD_U2        U2.19  U2.21  U2.22  U2.56  U2.59  U2.54  C24.1  C25.1  C26.1  C27.1  C28.1  C29.1  FB3.2
+BAT_RAW        J2.1  SW1.COM
+BIASINV_U1     U1.61  R2.2  C16.2
+BIASINV_U2     U2.61  R4.2  C32.2
+BIASOUT_U1     U1.63  R2.1  C16.1  R37.1
+BIASOUT_U2     U2.63  R4.1  C32.1
+BIAS_ELEC      J1.20  J1.21  R37.2
+BOOST_FB       U4.FB  R39.2  R40.1
+BOOST_SW       U4.SW  L1.2
+CLK_2M048      U1.37  U2.37  R38.2
+CLK_OSC        Y1.OUT  R38.1
+DAISY          U1.41  U2.43
+DVDD           U1.48  U1.50  C14.1  C15.1  U2.48  U2.50  C30.1  C31.1  Y1.VDD  Y1.STDBY  C65.1  U6.OUT  C73.1  R42.2
+E0_N           J1.3  R6.1
+E0_P           J1.4  R5.1
+E10_N          J1.13  R26.1
+E10_P          J1.14  R25.1
+E11_N          J1.27  R28.1
+E11_P          J1.28  R27.1
+E12_N          J1.15  R30.1
+E12_P          J1.16  R29.1
+E13_N          J1.25  R32.1
+E13_P          J1.26  R31.1
+E14_N          J1.17  R34.1
+E14_P          J1.18  R33.1
+E15_N          J1.23  R36.1
+E15_P          J1.24  R35.1
+E1_N           J1.37  R8.1
+E1_P           J1.38  R7.1
+E2_N           J1.5  R10.1
+E2_P           J1.6  R9.1
+E3_N           J1.35  R12.1
+E3_P           J1.36  R11.1
+E4_N           J1.7  R14.1
+E4_P           J1.8  R13.1
+E5_N           J1.33  R16.1
+E5_P           J1.34  R15.1
+E6_N           J1.9  R18.1
+E6_P           J1.10  R17.1
+E7_N           J1.31  R20.1
+E7_P           J1.32  R19.1
+E8_N           J1.11  R22.1
+E8_P           J1.12  R21.1
+E9_N           J1.29  R24.1
+E9_P           J1.30  R23.1
+GND            U1.20  U1.23  U1.32  U1.57  U1.58  U1.53  U1.33  U1.49  U1.51  U1.25  U1.31  C1.2  C2.2  C3.2  C4.2  C5.2  C6.2  C7.2  C8.2  C9.2  C10.2  C11.2  C12.2  C13.2  C14.2  C15.2  U1.38  U1.52  R1.2  U2.20  U2.23  U2.32  U2.57  U2.58  U2.53  U2.33  U2.49  U2.51  U2.25  U2.31  C17.2  C18.2  C19.2  C20.2  C21.2  C22.2  C23.2  C24.2  C25.2  C26.2  C27.2  C28.2  C29.2  C30.2  C31.2  U2.38  U2.52  R3.2  U2.41  J1.1  J1.2  J1.19  J1.22  J1.39  J1.40  C33.2  C34.2  C35.2  C36.2  C37.2  C38.2  C39.2  C40.2  C41.2  C42.2  C43.2  C44.2  C45.2  C46.2  C47.2  C48.2  C49.2  C50.2  C51.2  C52.2  C53.2  C54.2  C55.2  C56.2  C57.2  C58.2  C59.2  C60.2  C61.2  C62.2  C63.2  C64.2  Y1.GND  C65.2  J2.2  U4.GND  R40.2  C66.2  C67.2  C68.2  C69.2  U5.GND  C70.2  C71.2  U6.GND  C72.2  C73.2  U3.GND  U3.BAT-  R41.2  R44.2  C74.2  J3.VSS  J3.SHELL  C75.2  C76.2
+GPIO_U1        U1.42  U1.44  U1.45  U1.46  R1.1
+GPIO_U2        U2.42  U2.44  U2.45  U2.46  R3.1
+IN_U1_1N       R6.2  C34.1  U1.15
+IN_U1_1P       R5.2  C33.1  U1.16
+IN_U1_2N       R8.2  C36.1  U1.13
+IN_U1_2P       R7.2  C35.1  U1.14
+IN_U1_3N       R10.2  C38.1  U1.11
+IN_U1_3P       R9.2  C37.1  U1.12
+IN_U1_4N       R12.2  C40.1  U1.9
+IN_U1_4P       R11.2  C39.1  U1.10
+IN_U1_5N       R14.2  C42.1  U1.7
+IN_U1_5P       R13.2  C41.1  U1.8
+IN_U1_6N       R16.2  C44.1  U1.5
+IN_U1_6P       R15.2  C43.1  U1.6
+IN_U1_7N       R18.2  C46.1  U1.3
+IN_U1_7P       R17.2  C45.1  U1.4
+IN_U1_8N       R20.2  C48.1  U1.1
+IN_U1_8P       R19.2  C47.1  U1.2
+IN_U2_1N       R22.2  C50.1  U2.15
+IN_U2_1P       R21.2  C49.1  U2.16
+IN_U2_2N       R24.2  C52.1  U2.13
+IN_U2_2P       R23.2  C51.1  U2.14
+IN_U2_3N       R26.2  C54.1  U2.11
+IN_U2_3P       R25.2  C53.1  U2.12
+IN_U2_4N       R28.2  C56.1  U2.9
+IN_U2_4P       R27.2  C55.1  U2.10
+IN_U2_5N       R30.2  C58.1  U2.7
+IN_U2_5P       R29.2  C57.1  U2.8
+IN_U2_6N       R32.2  C60.1  U2.5
+IN_U2_6P       R31.2  C59.1  U2.6
+IN_U2_7N       R34.2  C62.1  U2.3
+IN_U2_7P       R33.2  C61.1  U2.4
+IN_U2_8N       R36.2  C64.1  U2.1
+IN_U2_8P       R35.2  C63.1  U2.2
+SD_CS          U3.D6  J3.DAT3_CS  R45.1
+SD_D1          J3.DAT1  R46.1
+SD_D2          J3.DAT2  R47.1
+SD_MISO        U3.D7  J3.DAT0_DO  R48.1
+SD_MOSI        U3.D5  J3.CMD_DI
+SD_SCK         U3.D4  J3.CLK
+TP_DRDY2       U2.47  TP1.1
+V5P4           U4.VOUT  R39.1  C67.1  C68.1  FB1.1
+V5P4_F         FB1.2  C69.1  U5.IN  U5.EN  C70.1  U6.IN  U6.EN  C72.1
+VBAT           SW1.A  U4.VIN  U4.EN  L1.1  C66.1  U3.BAT+  R43.1
+VBAT_SENSE     U3.D0  R43.2  R44.1  C74.1
+VCAP1_U1       U1.28  C3.1
+VCAP1_U2       U2.28  C19.1
+VCAP2_U1       U1.30  C4.1
+VCAP2_U2       U2.30  C20.1
+VCAP3_U1       U1.55  C6.1  C7.1
+VCAP3_U2       U2.55  C22.1  C23.1
+VCAP4_U1       U1.26  C5.1
+VCAP4_U2       U2.26  C21.1
+VREFP_U1       U1.24  C1.1  C2.1
+VREFP_U2       U2.24  C17.1  C18.1
